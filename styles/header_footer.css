@@ -1,0 +1,56 @@
+/***HEADER***/
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--light-grey);
+  padding: 0 2rem;
+
+  .fullLogo {
+    display: flex;
+    align-items: center;
+
+    h3 {
+      position: relative;
+      left: -5px;
+      font-style: italic;
+      color: var(--dark-cyan);
+    }
+
+    img {
+      max-width: 60px;
+    }
+  }
+
+  .linkToTaskBtn {
+    cursor: pointer;
+  }
+  .taskBtn {
+    background-color: var(--cyan);
+    padding: 8px 24px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+}
+
+/***HEADER HOVER EFFECTS***/
+.taskBtn:hover {
+  background-color: var(--dark-cyan);
+}
+
+/***FOOTER***/
+footer {
+  background-color: var(--cyan);
+  width: 100%;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  p {
+    font-size: 0.7rem;
+  }
+}
