@@ -3,10 +3,14 @@
   --font: "Montserrat", Verdana, sans-serif;
 
   --white: #fff;
-  --cyan: #5ce1e6;
   --black: #111827;
   --light-grey: #D1D5DB;
-  --dark-cyan: #164E63;
+  --cyan: #5ce1e6;
+  --hover-cyan: #38D4DB;
+  --green: #34D399;
+  --hover-green: #10B981;
+  --red: #F87171;
+  --hover-red: #EF4444;
 }
 
 /*Reset of predefined values*/
@@ -30,4 +34,23 @@
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 1rem;
+}
+
+html, body {
+  height: 100%;
+}/* every section is below the other */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* to make sure if a page is not completely filled, header and footer are corectly placed */
+
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }

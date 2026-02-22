@@ -38,7 +38,7 @@ header {
 
 /***HEADER HOVER EFFECTS***/
 .taskBtn:hover {
-  background-color: var(--dark-cyan);
+  background-color: var(--hover-cyan);
 }
 
 /***FOOTER***/

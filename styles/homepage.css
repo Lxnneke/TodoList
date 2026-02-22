@@ -1,0 +1,59 @@
+h1 {
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.toDoItem {
+  border: 1px solid var(--cyan);
+  border-radius: 3rem;
+  padding: 0.3rem 0.5rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70vw;
+}
+
+.toDoText {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn {
+  border-radius: 1rem;
+  padding: 0.5rem 0.8rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.editBtn {
+  background-color: var(--cyan);
+}
+.editBtn:hover {
+  background-color: var(--hover-cyan);
+}
+
+.deleteBtn {
+  background-color: var(--red);
+}
+.deleteBtn:hover {
+  background-color: var(--hover-red);
+}
+
+.tickBtn {
+  background-color: var(--green);
+  padding: 0.4rem 0.7rem;
+}
+.tickBtn:hover {
+  background-color: var(--hover-green);
+}
+
+
+@media only screen and (min-width: 992px) {
+  .toDoItem {
+    width: 50vw;
+  }
+}
